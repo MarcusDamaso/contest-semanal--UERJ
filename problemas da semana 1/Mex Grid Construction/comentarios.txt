@@ -1,0 +1,1 @@
+Pensar em operações XOR em c++
