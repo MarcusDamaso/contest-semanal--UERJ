@@ -1,0 +1,3 @@
+O problema nos fornece uma dica na sua Constraints (restrições) , como os valores teste vao ate a 10⁵ e os valores das linhas e das colunas até 10⁹ no pior caso teriamos 10²³ operações, o que nao seria possivel fazer em 1 segundo caso fossemos percorrer toda a matriz.
+
+É necessario então observar um padrão matematico escondido no problema, que nesse caso basta separar x e y em 4 caso - quando x >= y (x par / impar) e x < y (y impar /y par).
